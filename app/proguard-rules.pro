@@ -1,0 +1,2 @@
+-keep class com.matrixos.note60.hardware.MatrixLedUserService { *; }
+-keep class com.matrixos.note60.IMatrixLedService** { *; }
